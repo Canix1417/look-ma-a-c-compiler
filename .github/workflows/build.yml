@@ -1,4 +1,4 @@
-name: Build look-ma-a-c-compiler
+name: Build
 
 on:
   push:
